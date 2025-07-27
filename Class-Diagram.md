@@ -1,1 +1,1 @@
-![](https://github.com/abearz8/blackjack/blob/main/Wiki-Images/ClassDiagram.jpg)
+![](https://github.com/abearz8/blackjack/blob/main/Wiki-Images/ClassDiagram.png)
