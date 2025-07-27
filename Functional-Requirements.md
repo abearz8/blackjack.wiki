@@ -3,7 +3,7 @@
 | Actor: | User |
 |--------|------|
 | **Description:** | person who plays the game in their browser, with the goal of obtaining as much money as possible by winning games of blackjack and betting their money |
-| **Aliases:** | gamer |
+| **Aliases:** | player |
 | **Inherits:** | none |
 | **Actor Type:** | person, end user |
 | **Active/Passive:** | active |
@@ -17,31 +17,31 @@
 | **Active/Passive:** | passive |
 
 # Use Cases
-## Click Cookie to Increase Score
+## Add Chip to Pot
 | **Category** | **Description** |
 |--------|------|
 | **Primary Actor:** | User |
-| **Secondary Actor:** | Dev |
-| **Goal in Context:** | When the cookie in the middle of the screen is clicked increase the score by however much the multiplier is at currently |
-| **Preconditions:** | Nothing |
-| **Trigger:** | Clicking cookie image |
-| **Scenario:** | User is on the main screen with a cookie in the middle > user clicks cookie > score increases |
-| **Exceptions:** | Errors could arrive but will be caught. Cookie is always clickable |
-| **Priority:** | 10 - Highest |
-| **Activity Diagram:** | ![](https://github.com/abearz8/cookie-clicker/blob/main/Wiki-Images/ClickCookie.png) |
+| **Secondary Actor:** | |
+| **Goal in Context:** | When a chip at the bottom of the screen is pressed, and the user has enough money to put it in the pot, a new chip should appear in the centre of the screen (which can be removed by clicking it) and the wagered amount should go up. Just like throwing in and taking out chips from the pot in real life |
+| **Preconditions:** | User has enough money to put a chip into the middle (ie button is not grey and inactive because the user has too little money) |
+| **Trigger:** | Clicking a chip icon that is not grey and disabled |
+| **Scenario:** | User is on the main screen with enough money to put a chip in the middle as a bet for the incoming game |
+| **Exceptions:** | Errors could arrive but will be caught. Certain chips are disabled when user doesn't have enough money to wager it |
+| **Priority:** | 8 - High |
+| **Activity Diagram:** | ![](https://github.com/abearz8/blackjack/blob/main/Wiki-Images/AddChip.png) |
 
-## Display Current Cookie Count
+## Start Game
 | **Category** | **Description** |
 |--------|------|
-| **Primary Actor:** | Behind Scenes |
+| **Primary Actor:** | User |
 | **Secondary Actor:** | |
-| **Goal in Context:** | Keep accurate and up to date score of the users cookies |
-| **Preconditions:** | Nothing |
-| **Trigger:** | Cookie is clicked or store item is bought |
-| **Scenario:** | change in cookies happens > reflect it to the user's browser |
+| **Goal in Context:** | Once the user has enough chips in the pot that they want to wager, this will get the game going |
+| **Preconditions:** | User has placed chips into the middle pot to bet (wagered amount > 0) |
+| **Trigger:** | user clicks the start button |
+| **Scenario:** | user has bet their money and now wants the game to start |
 | **Exceptions:** | Errors could arrive but will be caught |
 | **Priority:** | 10 - Highest |
-| **Activity Diagram:** | ![](https://github.com/abearz8/cookie-clicker/blob/main/Wiki-Images/UpdateScore.png) |
+| **Activity Diagram:** | ![](https://github.com/abearz8/blackjack/blob/main/Wiki-Images/StartGame.png) |
 
 ## Buy Upgrades
 | **Category** | **Description** |
@@ -122,4 +122,4 @@
 | **Activity Diagram:** | ![](https://github.com/abearz8/cookie-clicker/blob/main/Wiki-Images/DevControls.png) |
 
 # Use Case Diagram
-![](https://github.com/abearz8/cookie-clicker/blob/main/Wiki-Images/Use%20Case%20Diagram.png)
+![](https://github.com/abearz8/blackjack/blob/main/Wiki-Images/UseCaseDiagram.png)
