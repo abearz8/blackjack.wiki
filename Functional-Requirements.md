@@ -43,53 +43,53 @@
 | **Priority:** | 10 - Highest |
 | **Activity Diagram:** | ![](https://github.com/abearz8/blackjack/blob/main/Wiki-Images/StartGame.png) |
 
-## Player Hits (update)
+## Player Hits 
 | **Category** | **Description** |
 |--------|------|
 | **Primary Actor:** | User |
-| **Secondary Actor:** | Dev |
+| **Secondary Actor:** | |
 | **Goal in Context:** | User chooses to take an additional card in an attempt to get closer to 21 without busting |
-| **Preconditions:** | It is currently the user's turn and their hand total is less than 21 |
+| **Preconditions:** | Game has been started and player's hand total is less than 21 |
 | **Trigger:** | User clicks the "Hit" button |
 | **Scenario:** | User clicks "Hit" > receives a new card > new hand value is calculated and shown |
 | **Exceptions:** | If the hand value exceeds 21, the player automatically loses (busts) |
 | **Priority:** | 5 - Medium |
 | **Activity Diagram:** | ![](https://github.com/abearz8/blackjack/blob/main/Wiki-Images/PlayerHits.png) |
 
-## Player Stands (update)
+## Player Stands
 | **Category** | **Description** |
 |--------|------|
 | **Primary Actor:** | Behind Scenes |
 | **Secondary Actor:** | |
 | **Goal in Context:** | When the user chooses to stand, control passes to the dealer who then plays out their hand according to fixed rules |
-| **Preconditions:** | It is currently the user's turn |
+| **Preconditions:** | The game has been started and player no longer wants to hit |
 | **Trigger:** | User clicks the "Stand" button |
 | **Scenario:** | User stands > dealer reveals hidden card > dealer plays out hand > result is calculated and shown |
-| **Exceptions:** | Errors could occur in edge cases but will be handled (e.g., if dealer's hand logic fails) |
+| **Exceptions:** | Will be handled and logic will be tested so it is sound |
 | **Priority:** | 5 - Medium |
 | **Activity Diagram:** | ![](https://github.com/abearz8/blackjack/blob/main/Wiki-Images/PlayerStands.png) |
 
-## Player Wins (update)
+## Player Wins 
 | **Category** | **Description** |
 |--------|------|
 | **Primary Actor:** | User |
-| **Secondary Actor:** | Dev |
+| **Secondary Actor:** | |
 | **Goal in Context:** | When the player's hand is closer to 21 than the dealer's without busting, they win their wagered amount and have it added to their total money |
 | **Preconditions:** | The dealer has completed their turn and user has a valid winning hand |
-| **Trigger:** | Win conditions are met after both user and dealer have played |
+| **Trigger:** | Win conditions are met after both user and dealer have played (player's hand is higher than dealer's) |
 | **Scenario:** | User beats the dealer > winnings are added to user’s balance > win animation or message shown |
-| **Exceptions:** | Edge cases like ties or dealer busts may change behavior, but are handled |
+| **Exceptions:** | Edge cases like ties or dealer busts may change behavior but are handled |
 | **Priority:** | 3 - Low |
 | **Activity Diagram:** | ![](https://github.com/abearz8/blackjack/blob/main/Wiki-Images/PlayerWins.png) |
 
-## Player Loses (update)
+## Player Loses
 | **Category** | **Description** |
 |--------|------|
 | **Primary Actor:** | User |
-| **Secondary Actor:** | Dev |
+| **Secondary Actor:** | |
 | **Goal in Context:** | When the player busts or the dealer has a higher hand value without busting, the player's wagered chips are lost |
 | **Preconditions:** | Game has progressed to the end and the user did not win |
-| **Trigger:** | Loss conditions are met after both parties finish playing |
+| **Trigger:** | Loss conditions are met after both parties finish playing (player's hand exceeds 21 or is less than dealer's) |
 | **Scenario:** | User loses > wagered chips are deducted from balance > loss message shown |
 | **Exceptions:** | Edge cases like dealer hitting blackjack may cause instant loss but are handled |
 | **Priority:** | 3 - Low |
